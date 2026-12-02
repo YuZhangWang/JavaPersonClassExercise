@@ -30,7 +30,7 @@
 | 原始目录 | `Java/10PersonClassExercise` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaPersonClassExercise`](https://github.com/YuZhangWang/JavaPersonClassExercise) |
-| 配套博客 | [Person Class Exercise](https://yuzhang.wang/project-java-person-class-exercise/) |
+| 配套博客 | [Person Class Exercise](https://yuzhang.wang/275-java-person-class-exercise/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public class Person
 
 ## 相关文章
 
-- 博客文章：[Person Class Exercise](https://yuzhang.wang/project-java-person-class-exercise/)
+- 博客文章：[Person Class Exercise](https://yuzhang.wang/275-java-person-class-exercise/)
 - GitHub 仓库：[JavaPersonClassExercise](https://github.com/YuZhangWang/JavaPersonClassExercise)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
